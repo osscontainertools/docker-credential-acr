@@ -99,7 +99,8 @@ func TestGetSkipsMCR(t *testing.T) {
 		hosts []string
 		want  string
 	}{
-		{"off", []string{"FF_DOCKER_ACR_SKIP_MCR=0"}, []string{"123456789012.dkr.ecr.us-east-1.amazonaws.com", "docker.io"}, "serverURL does not refer to Azure Container Registry"},
+		// with the flag off mcr.microsoft.com waits on the managed identity endpoint
+		{"off", []string{"FF_DOCKER_ACR_SKIP_MCR=0"},[]string{"123456789012.dkr.ecr.us-east-1.amazonaws.com", "docker.io"}, "serverURL does not refer to Azure Container Registry"},
 		{"on", []string{"FF_DOCKER_ACR_SKIP_MCR=1"}, []string{"mcr.microsoft.com", "123456789012.dkr.ecr.us-east-1.amazonaws.com", "docker.io"}, credentials.NewErrCredentialsNotFound().Error()},
 	} {
 		t.Run(c.name, func(t *testing.T) {

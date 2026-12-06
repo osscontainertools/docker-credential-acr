@@ -1,3 +1,16 @@
+# v1.0.3 Release 2026-12-06
+
+## What's Changed
+### Bugfixes
+* `FF_DOCKER_ACR_SKIP_MCR=false` `mcr.microsoft.com` and other non-ACR hosts fail with a plain error instead of credentials not found: https://github.com/osscontainertools/docker-credential-acr/pull/78
+
+### Maintenance
+* build(deps): bump github.com/docker/cli from 29.10.0 to 29.10.1: https://github.com/osscontainertools/docker-credential-acr/pull/79
+* build(deps): bump github.com/golang-jwt/jwt/v5 from 5.3.1 to 5.4.0: https://github.com/osscontainertools/docker-credential-acr/pull/80
+* build(deps): bump step-security/harden-runner from 2.23.0 to 2.24.0: https://github.com/osscontainertools/docker-credential-acr/pull/81
+* build(deps): bump golang.org/x/crypto from 0.59.0 to 0.60.0: https://github.com/osscontainertools/docker-credential-acr/pull/82
+
+
 # v1.0.2 Release 2026-11-22
 
 ## What's Changed

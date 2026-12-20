@@ -1,3 +1,18 @@
+# v1.0.4 Release 2026-12-20
+
+## What's Changed
+### Maintenance
+* build(deps): bump github.com/Azure/azure-sdk-for-go/sdk/azcore from 1.24.0 to 1.24.1: https://github.com/osscontainertools/docker-credential-acr/pull/86
+* build(deps): bump github.com/docker/docker-credential-helpers from 0.9.13 to 0.9.14: https://github.com/osscontainertools/docker-credential-acr/pull/86
+* build(deps): bump github.com/Azure/azure-sdk-for-go/sdk/internal from 1.13.0 to 1.13.1: https://github.com/osscontainertools/docker-credential-acr/pull/86
+* build(deps): bump github.com/docker/cli from 29.10.1 to 29.10.2: https://github.com/osscontainertools/docker-credential-acr/pull/86
+* build(deps): bump golang.org/x/crypto from 0.60.0 to 0.62.0: https://github.com/osscontainertools/docker-credential-acr/pull/90
+* build(deps): bump golang.org/x/sys from 0.50.0 to 0.51.0: https://github.com/osscontainertools/docker-credential-acr/pull/90
+* build(deps): bump github.com/klauspost/compress from 1.20.5 to 1.21.0: https://github.com/osscontainertools/docker-credential-acr/pull/89
+* build(deps): bump step-security/harden-runner from 2.24.0 to 2.24.1: https://github.com/osscontainertools/docker-credential-acr/pull/91
+* build(deps): bump golangci/golangci-lint-action from 9.3.0 to 10.0.0: https://github.com/osscontainertools/docker-credential-acr/pull/92
+
+
 # v1.0.3 Release 2026-12-06
 
 ## What's Changed
